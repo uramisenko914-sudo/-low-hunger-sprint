@@ -14,6 +14,6 @@ public class FoodDataMixin {
 
     @Inject(method = "hasEnoughFood", at = @At("HEAD"), cancellable = true)
     private void allowSprintAtOneHunger(CallbackInfoReturnable<Boolean> cir) {
-        cir.setReturnValue(this.foodLevel >= 1);
+        cir.setReturnValue(true);
     }
 }
