@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "lowhungersprint",
+  "version": "${version}",
+  "name": "Low Hunger Sprint",
+  "description": "Allows sprinting even with just 1 hunger point.",
+  "authors": [
+    "User"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    "lowhungersprint.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
